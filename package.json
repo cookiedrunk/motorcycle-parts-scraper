@@ -1,0 +1,28 @@
+{
+  "name": "motorcycle-parts-scraper",
+  "version": "1.0.0",
+  "description": "改車零件自動搜尋系統 - 監測 Google/Instagram/eBay/Shopee 等平台",
+  "main": "scraper.js",
+  "scripts": {
+    "start": "node scraper.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "scraper",
+    "motorcycle",
+    "parts",
+    "ebay",
+    "instagram",
+    "shopee"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.0",
+    "cheerio": "^1.0.0-rc.12",
+    "node-cron": "^3.0.2"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}

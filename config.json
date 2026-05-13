@@ -1,0 +1,81 @@
+{
+  "scraper_config": {
+    "run_interval_hours": 12,
+    "max_results_per_search": 20,
+    "timeout_seconds": 30
+  },
+  "search_items": [
+    {
+      "id": 1,
+      "name": "P16把手",
+      "keywords": ["P16把手", "P16 handlebar"],
+      "price_range": {
+        "min": 50,
+        "max": 500,
+        "currency": "USD"
+      },
+      "sources": ["instagram", "ebay", "shopee", "forums"],
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "機車座墊",
+      "keywords": ["機車座墊", "motorcycle seat"],
+      "price_range": {
+        "min": 100,
+        "max": 1000,
+        "currency": "USD"
+      },
+      "sources": ["instagram", "ebay", "forums"],
+      "enabled": true
+    },
+    {
+      "id": 3,
+      "name": "排氣管",
+      "keywords": ["排氣管", "exhaust pipe"],
+      "price_range": {
+        "min": 200,
+        "max": 2000,
+        "currency": "USD"
+      },
+      "sources": ["instagram", "ebay", "shopee"],
+      "enabled": true
+    }
+  ],
+  "search_sources": {
+    "instagram": {
+      "enabled": true,
+      "search_url": "https://www.google.com/search?q=site:instagram.com+{keyword}"
+    },
+    "ebay": {
+      "enabled": true,
+      "search_url": "https://www.google.com/search?q=site:ebay.com+{keyword}"
+    },
+    "shopee": {
+      "enabled": true,
+      "regions": ["co.id", "com.my", "ph", "sg", "th"],
+      "search_url": "https://www.google.com/search?q=site:shopee.{region}+{keyword}"
+    },
+    "forums": {
+      "enabled": true,
+      "sites": [
+        "gMotorbike.com",
+        "carmodel.com.tw",
+        "motorcyclelover.net"
+      ],
+      "search_url": "https://www.google.com/search?q={keyword}+site:{site}"
+    }
+  },
+  "notification": {
+    "email_enabled": false,
+    "email_address": "your_email@gmail.com",
+    "telegram_enabled": false,
+    "telegram_token": "",
+    "telegram_chat_id": ""
+  },
+  "result_settings": {
+    "save_history_days": 30,
+    "duplicate_detection": true,
+    "auto_remove_old_results": true
+  }
+}
